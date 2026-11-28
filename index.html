@@ -332,7 +332,7 @@ h1,h2,h3{font-family:var(--head);line-height:1.08;letter-spacing:-.02em}
 /* Lightbox */
 dialog{border:0;background:transparent;max-width:94vw;max-height:92vh;margin:auto}
 dialog::backdrop{background:rgba(10,11,14,.88)}
-dialog img{max-height:88vh;border-radius:4px}
+dialog img{max-width:94vw;max-height:88vh;width:auto;height:auto;display:block;border-radius:4px}
 dialog button{position:absolute;top:-6px;right:-6px;width:38px;height:38px;border-radius:50%;border:0;background:var(--red);color:#fff;font-size:1.3rem;cursor:pointer}
 
 @media(prefers-reduced-motion:reduce){.slide.on,.track,.hero h1 em{animation:none;transform:none}html{scroll-behavior:auto}.slide{transition:none}}
@@ -426,7 +426,7 @@ dialog button{position:absolute;top:-6px;right:-6px;width:38px;height:38px;borde
       <button class="m6"><img loading="lazy" src="showroom-6.jpg" alt="Bedroom with upholstered bed, built-in wardrobe, open clothing rails and bedside table" width="1200" height="900"></button>
       <button class="m7"><img loading="lazy" src="showroom-7.jpg" alt="Wide showroom with central material display, large windows and wall of cabinet samples" width="1200" height="656"></button>
       <button class="m8"><img loading="lazy" src="showroom-8.jpg" alt="Dark media wall with television, stone-look panels and pale curved sofa, carpentry services in Singapore" width="1200" height="685"></button>
-      <button class="m9"><img loading="lazy" src="showroom-9.jpg" alt="Kitchen cabinetry and island in an open-plan interior, ReHoVa kitchen renovation in Singapore" width="1200" height="478"></button>
+      <button class="m9"><img loading="lazy" src="showroom-9.JPG" alt="Kitchen cabinetry and island in an open-plan interior, ReHoVa kitchen renovation in Singapore" width="1200" height="478"></button>
     </div>
     <div class="more"><a href="gallery.html" class="btn btn-dark">View Full Gallery</a></div>
   </div>
@@ -451,6 +451,7 @@ dialog button{position:absolute;top:-6px;right:-6px;width:38px;height:38px;borde
 <section class="sec">
   <div class="wrap">
     <h2 class="h2">What we do</h2>
+    <p class="lead">Explore our <a href="services.html">renovation services in Singapore</a> for homes, clinics and commercial spaces.</p>
     <div class="rows">
       <a class="row" href="services.html"><h3>Residential Renovation</h3><p>Feature walls, wardrobes, kitchens and full-home renovation, built to your timeline and budget.</p></a>
       <a class="row" href="services.html"><h3>Commercial Fit-Out</h3><p>Practical, durable fit-outs for offices, clinics, retail and F&amp;B, with dependable supervision.</p></a>
@@ -560,7 +561,7 @@ function start(){clearInterval(t);if(!matchMedia('(prefers-reduced-motion: reduc
 dots.children[0].classList.add('on');start();
 // Lightbox
 const lb=$('#lb'),lbi=$('#lbi');
-$$('#mosaic button').forEach(b=>b.onclick=()=>{const image=b.querySelector('img');lbi.alt=image.alt;lbi.loading='eager';lbi.src=image.currentSrc||image.src;lbi.onload=()=>{lbi.width=lbi.naturalWidth;lbi.height=lbi.naturalHeight};lb.showModal()});
+$$('#mosaic button').forEach(b=>b.onclick=()=>{const image=b.querySelector('img');lbi.alt=image.alt;lbi.loading='eager';lbi.src=image.currentSrc||image.src;lb.showModal()});
 lb.onclick=e=>{if(e.target!==$('#lbi'))lb.close()};
 </script>
 </body>
